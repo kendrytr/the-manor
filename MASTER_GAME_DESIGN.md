@@ -1,5 +1,5 @@
 # The Manor | Master game design
-Version 0.3 • December 17, 2026 • living source of truth
+Version 0.4 • December 17, 2026 • living source of truth
 
 ## Approved direction (do not revise without approval)
 - Supplemental K–5 educational adventure, not a replacement curriculum. Practical application of existing learning, persistent relationships, belongings and world state. Begin with kindergarten. Academic progress and story progress are independent; a grade transition must not reset the world or require finishing a fixed storyline.
@@ -21,12 +21,13 @@ Version 0.3 • December 17, 2026 • living source of truth
 8. Family evening and bedtime; no magical reveal Day One.
 9. Day Two: dog leads player to ordinary door accidentally, opens to Bellavalle. Dog runs toward piazza, local child helps retrieve dog. Player joins bread deliveries, meets residents, hears of harvest celebration. Grandma does not give away her connection.
 
-## Draft dialogue — subject to approval
-Younger sister: “Mom, why did we have to move so far away? I'm going to miss our house and our friends.”
-Mom: “I know, sweetheart. But Grandma's house is very big, and she could use some help taking care of it. Dad and I thought it would be nice to live closer to her.”
-Dad: “And we'll have more time to do things together. Just wait until you see the gardens!”
-Younger sister: “Are we almost there?”
-Dad: “Actually, I think that's it up ahead!”
+## Opening film dialogue (v0.4 implementation; subject to approval)
+Sister: “Mom, remind me again why we had to leave our house and our friends to live all the way out here?”
+Mom: “I know it is a big change. Grandma needs help looking after her house and the grounds, and we want to be near her.”
+Dad: “And we will have more time together, away from all that rushing about.”
+Sister: “Is that Grandma's house?”
+Dad: “It certainly is. Look, there she is!”
+This is a repeat conversation, not a first explanation of the move. The film shows the family car and manor exterior with gentle camera movement; family voices are supplied by browser speech, and the video itself includes captions and an original instrumental score. No magic foreshadowing.
 
 ## Manor layout (approved concept; not architectural blueprint)
 Main house: entrance hall/stairs, kitchen/pantry, breakfast room, drawing room, Grandma's suite, conservatory. East wing: ground-floor art studio and double-height grand library; upper music room, gallery, curiosity room. Upper family quarters: player, sister and parents' bedrooms, bathroom, landing/map room. West wing: sitting room, archives, guest room, unexplored rooms. Attic and cellar. Grounds: formal gardens, kitchen garden, orchard, woodland, pond/boathouse, stables, workshop, gardener's cottage, front courtyard. Magical doors may appear in ordinary spaces, not only west wing.
@@ -45,3 +46,10 @@ Suggested 36 weeks, 3 guided sessions per week, 108 sessions, 15–25 min; flexi
 
 ## Update discipline
 Keep this document in the repository, review before changes, distinguish approved requirements from proposals, record deviations, do not silently replace approved art or mechanics. Test old navigation and sorting after each update; test child-first accessibility, mobile layout, local persistence, and all new interactions. Confirm visual consistency and historical reference checks before production. Keep same GitHub Pages URL by replacing files in existing repository.
+
+## v0.4 release record (December 17, 2026)
+- Canonical Day One now starts after parent setup: 36-second illustrated MP4 with camera movement, captioned backstory, original synthesized instrumental score, device speech during play, pause/replay/continue; Grandma welcomes the family outside; entrance and upstairs navigation; existing six-item bedroom sorting; sister's room and train-piece matching; Grandma's garden conversation; optional Dad number matching and Mom grocery classification; dinner counting; library bedtime story and Day One completion. Day Two is not yet implemented. No early reveal of Grandma's knowledge.
+- Full-viewport game layout, fullscreen button, landscape recommended; wide/portrait screens preserve artwork proportions with softly blurred margins. Bottom tray moves the scene upward to leave targets visible. Decorative globe and flower hotspots removed, default hints off.
+- Parent setup uses 16 painted portrait presets in place of flat SVG. Hair/eye preferences save but do not individually modify the portrait yet. Family appearance suggestions and overrides retained; East Asian family board still missing; individual relatives and mixed-family options not yet fully implemented. Portraits are not animated sprites. Dialogue uses portrait cards and device speech rather than lip-synced animation. Other room and activity assets remain provisional; some activities use simplified symbols pending production art.
+- New story uses separate v4 progress keys, preserving old prototype keys and profile but starting the canonical story fresh. Restart resets Day One while retaining appearance. Local only; no online account or security lock. Actual browser speech and GitHub deployment not yet verified. Chromium DOM test with simulated storage and voice disabled passed opening navigation, all six sorting actions, sister, garden, Dad, Mom, dinner, bedtime, and parent-mode resume; normal page navigation was blocked by test environment. No JS errors in tested sequence. MP4 decoded in test and duration confirmed.
+- Keep approved art and requirements locked; new dialogue, room staging and temporary activities are reviewable. Next: refine Day One art and in-world interactions, voice and cinematic quality, then implement Day Two accidental discovery and Bellavalle. No change to the agreed opening sequence or the 1995/1895 timelines.
