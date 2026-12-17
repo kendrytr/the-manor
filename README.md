@@ -1,1 +1,2 @@
-# the-manor
+# The Manor v0.3
+Open index.html in a browser, or upload index.html and MASTER_GAME_DESIGN.md to the existing `the-manor` GitHub repository root and commit. Keep existing GitHub Pages settings (main / root). No external assets required. The game URL remains unchanged. On load, parent setup appears; select appearance, then Enter as child. Tap trunk, choose a picture, tap actual bookshelf/dresser/toy area. Speaker repeats instructions. Parent button allows settings changes or restart. Local storage may be restricted in file previews; use GitHub Pages for persistence. This is a test build, not the story introduction.
