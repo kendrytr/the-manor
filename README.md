@@ -1,7 +1,12 @@
-# The Manor v0.4
+# The Manor v0.5
 
-Open `index.html` in a modern browser or upload it to the root of your existing GitHub Pages repository, replacing v0.3. All assets, including the 36-second MP4, are embedded. No dependencies or build step. The design document can also be uploaded beside it.
+## Play or publish
+- Open **index.html** in a modern browser, or extract this ZIP and replace the root **index.html** in your existing GitHub Pages repository. The master design document may be uploaded beside it. It is a single self-contained HTML file (under GitHub's 25 MB per-file web-upload limit); no build step, external assets or dependencies.
+- After your existing Pages deployment finishes, reload the same play URL. If the old version still appears, refresh the page or clear that site's cache.
+- Parent setup is presented on launch. Choose the portrait, review family suggestions, save and enter as child. Select Resume to skip changing a saved profile. Restart Day One retains the current appearance selections.
+- Fullscreen is browser-dependent; landscape recommended. Narration uses the device's speech voices. On devices without available speech, subtitles remain available.
+- This release intentionally starts a fresh v0.5 Day One; older v0.4 progress is not deleted. v0.5 progress is saved locally on the same browser/device. Day Two is not yet available.
+- The entire Day One sequence passed a scripted simulated DOM test, not a live-browser visual test. Actual device testing remains necessary.
 
-Parent setup: select a painted child portrait, choose a family and enter as child. The canonical story starts from the beginning once per browser; use Restart child progress to reset and replay. The fullscreen icon requests browser fullscreen where supported; landscape is recommended. Speech uses the device's voices. Progress is local to the browser.
-
-This is a Day One prototype, not the complete game. No Bellavalle visit yet. See the master design document for scope and limitations.
+## Review sequence
+Parent setup → countryside film → Grandma's welcome → stairs → bedroom unpacking → Sophie's train → Grandma's garden harvest and sorting → optional Dad/Mom help → set table → dinner scene → library illustrated book → pajamas/bed → Day One complete.
