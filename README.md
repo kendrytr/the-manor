@@ -1,8 +1,14 @@
-# The Manor v0.7
+# The Manor v0.8 — Day One polish
 
-Extract the ZIP and replace your root **index.html** in your existing GitHub Pages repository. This is a self-contained HTML file, with all artwork embedded; no dependencies.
+Extract the ZIP. Replace the root **index.html** in your existing GitHub Pages repository. It contains all game artwork and logic and requires no external media files.
 
-- Opening now cuts between five distinct views of the actual speaker, with separate art for all five family appearance collections.
-- Choose **Auto-play** to play the illustrated sequence with narrated timing, or use Continue manually. Pause, listen again, skip and replay are available.
-- Select **Replay opening** in parent setup to preview it without resetting saved progress.
-- All other Day One content and v0.6 progress are preserved. Landscape is recommended. No actual motion-generated video/lip sync, only new cinematic illustrated frames.
+Open the parent setup, choose **Replay opening** to see the new scenic introduction without affecting progress. To play all the updated Day One activities, choose **Restart Day One**, then Save & enter as child. Existing appearance choices remain.
+
+- Three quiet cinematic landscape shots with original background music before the dialogue.
+- Picture-led navigation, spoken directions and gentle correct-answer chime.
+- Twelve unpacking items, six train shapes, twelve box labels, and five sets of five table items.
+- Family-collection dinner art and separate night illustrations; expanded storybook and improved bed routine.
+
+Opening music and correct-answer chime can be turned off in parent settings. Narration uses the device's available voices. The opening and meal are illustrated scenes rather than animated films. Real mobile browser/audio/animation testing is still required.
+
+See MASTER_GAME_DESIGN.md for the detailed playtest correction register and migration behavior.
