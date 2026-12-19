@@ -1,11 +1,8 @@
-# The Manor v0.6
+# The Manor v0.7
 
-## Play or update
-- Extract this ZIP and replace the root **index.html** in your existing GitHub Pages repository (or open it in a modern browser).
-- Everything is embedded in one HTML file under 10 MB. No build step, external files, services or dependencies.
-- Existing appearance and Day One progress from v0.5 remain local to the same browser.
-- To try the revised opening without restarting the child's progress, use **Replay opening** in parent setup. To begin a new Day One, use **Restart Day One**.
-- Landscape recommended. Device speech voices and touchscreen layout depend on browser.
+Extract the ZIP and replace your root **index.html** in your existing GitHub Pages repository. This is a self-contained HTML file, with all artwork embedded; no dependencies.
 
-## This release
-Grand upper gallery; realistically staged garden with individual pickable apples, pears and carrots; new interactive illustrated opening instead of the previous simulated film. Original story and all other Day One gameplay preserved. True video footage is still a possible separately approved upgrade; no paid video generation was used. Tested via simulated DOM flow, not a live browser. Day Two is still future work.
+- Opening now cuts between five distinct views of the actual speaker, with separate art for all five family appearance collections.
+- Choose **Auto-play** to play the illustrated sequence with narrated timing, or use Continue manually. Pause, listen again, skip and replay are available.
+- Select **Replay opening** in parent setup to preview it without resetting saved progress.
+- All other Day One content and v0.6 progress are preserved. Landscape is recommended. No actual motion-generated video/lip sync, only new cinematic illustrated frames.
